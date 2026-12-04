@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "base": "dark",
+  "tokens": {
+    "--background": "#0a0a0a",
+    "--editor-surface": "#141414",
+    "--card": "#141414",
+    "--muted": "#141414",
+    "--sidebar": "#141414",
+    "--worktree-sidebar": "#141414",
+    "--tab-bar": "#141414",
+    "--tab-inactive": "#141414",
+    "--tab-active": "#1c1c1c",
+    "--popover": "#1b1b1b",
+    "--secondary": "#1b1b1b",
+    "--foreground": "#d4d4d4",
+    "--card-foreground": "#d4d4d4",
+    "--popover-foreground": "#d4d4d4",
+    "--secondary-foreground": "#d4d4d4",
+    "--accent-foreground": "#d4d4d4",
+    "--sidebar-foreground": "#d4d4d4",
+    "--worktree-sidebar-foreground": "#d4d4d4",
+    "--sidebar-accent-foreground": "#d4d4d4",
+    "--worktree-sidebar-accent-foreground": "#d4d4d4",
+    "--tab-active-foreground": "#e4e4e4",
+    "--muted-foreground": "#8f8f8f",
+    "--tab-inactive-foreground": "#808080",
+    "--chat-muted-foreground": "#808080",
+    "--chat-bold-foreground": "#e6e6e6",
+    "--primary": "#d4d4d4",
+    "--primary-foreground": "#141414",
+    "--sidebar-primary": "#d4d4d4",
+    "--sidebar-primary-foreground": "#141414",
+    "--theme-accent-foreground": "#0f0f0f",
+    "--accent": "#262626",
+    "--sidebar-accent": "#1c1c1c",
+    "--worktree-sidebar-accent": "#1c1c1c",
+    "--worktree-sidebar-active": "#212121",
+    "--worktree-sidebar-active-border": "#212121",
+    "--border": "#1a1a1a",
+    "--input": "#1e1e1e",
+    "--floating-border": "rgb(255 255 255 / 0.075)",
+    "--menu-separator": "#222222",
+    "--sidebar-border": "#1a1a1a",
+    "--worktree-sidebar-border": "#1a1a1a",
+    "--worktree-sidebar-section-divider": "#1a1a1a",
+    "--split-divider": "#1a1a1a",
+    "--split-divider-hover": "rgb(255 255 255 / 0.14)",
+    "--ring": "#4f4f4f",
+    "--sidebar-ring": "#4f4f4f",
+    "--worktree-sidebar-ring": "#4f4f4f",
+    "--tab-active-indicator": "#4f4f4f",
+    "--host-badge": "#1f1f1f",
+    "--host-badge-foreground": "#878787",
+    "--chat-user-message": "#1e1e1e",
+    "--chat-code-block": "#0f0f0f",
+    "--chat-inline-code": "rgb(255 255 255 / 0.07)",
+    "--chat-inline-code-foreground": "#d0d0d0",
+    "--chat-inline-code-border": "transparent",
+    "--chat-selection": "rgb(140 170 255 / 0.28)",
+    "--chat-selection-foreground": "#ffffff",
+    "--editor-selection": "rgb(140 170 255 / 0.24)",
+    "--text-link": "#8c8c8c",
+    "--diff-added": "#7fcf9a",
+    "--diff-added-background": "rgb(127 207 154 / 0.10)",
+    "--diff-added-emphasis": "rgb(127 207 154 / 0.24)",
+    "--diff-added-gutter": "rgb(127 207 154 / 0.16)",
+    "--diff-removed": "#e88b8b",
+    "--diff-removed-background": "rgb(232 139 139 / 0.10)",
+    "--diff-removed-emphasis": "rgb(232 139 139 / 0.24)",
+    "--diff-removed-gutter": "rgb(232 139 139 / 0.16)",
+    "--git-decoration-added": "#7fcf9a",
+    "--git-decoration-modified": "#e8b87a",
+    "--git-decoration-deleted": "#e88b8b",
+    "--git-decoration-renamed": "#a9c1ff",
+    "--git-decoration-untracked": "#9fd3c0",
+    "--git-decoration-copied": "#a9c1ff",
+    "--git-decoration-ignored": "#666666",
+    "--chart-1": "#a9c1ff",
+    "--chart-2": "#9fd3c0",
+    "--chart-3": "#e8b87a",
+    "--chart-4": "#c9a7f0",
+    "--chart-5": "#e88b8b"
+  },
+  "tokenColors": [
+    {
+      "scope": [
+        "comment",
+        "punctuation.definition.comment"
+      ],
+      "settings": {
+        "foreground": "#5c5c5c",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "scope": [
+        "string",
+        "string.quoted",
+        "string.template",
+        "markup.inline.raw"
+      ],
+      "settings": {
+        "foreground": "#9fd3c0"
+      }
+    },
+    {
+      "scope": [
+        "entity.name.function",
+        "support.function",
+        "meta.function-call",
+        "entity.name.type",
+        "support.type",
+        "entity.name.class",
+        "storage.type.class"
+      ],
+      "settings": {
+        "foreground": "#e8b87a"
+      }
+    },
+    {
+      "scope": [
+        "constant.numeric",
+        "constant.language",
+        "constant.character",
+        "variable.other.constant",
+        "support.constant"
+      ],
+      "settings": {
+        "foreground": "#e8b87a"
+      }
+    },
+    {
+      "scope": [
+        "keyword",
+        "storage",
+        "storage.type",
+        "storage.modifier",
+        "keyword.control",
+        "keyword.operator.new"
+      ],
+      "settings": {
+        "foreground": "#9a9a9a"
+      }
+    },
+    {
+      "scope": [
+        "keyword.operator",
+        "punctuation",
+        "meta.brace",
+        "meta.delimiter"
+      ],
+      "settings": {
+        "foreground": "#7d7d7d"
+      }
+    },
+    {
+      "scope": [
+        "variable",
+        "variable.parameter",
+        "meta.definition.variable",
+        "entity.name.variable"
+      ],
+      "settings": {
+        "foreground": "#cfcfcf"
+      }
+    },
+    {
+      "scope": [
+        "variable.other.property",
+        "support.variable.property",
+        "meta.object-literal.key"
+      ],
+      "settings": {
+        "foreground": "#c8c8c8"
+      }
+    },
+    {
+      "scope": [
+        "entity.name.tag",
+        "support.class.component"
+      ],
+      "settings": {
+        "foreground": "#e8b87a"
+      }
+    },
+    {
+      "scope": [
+        "entity.other.attribute-name"
+      ],
+      "settings": {
+        "foreground": "#b0b0b0"
+      }
+    },
+    {
+      "scope": [
+        "markup.heading",
+        "entity.name.section"
+      ],
+      "settings": {
+        "foreground": "#e0e0e0",
+        "fontStyle": "bold"
+      }
+    },
+    {
+      "scope": [
+        "markup.bold"
+      ],
+      "settings": {
+        "foreground": "#e0e0e0",
+        "fontStyle": "bold"
+      }
+    },
+    {
+      "scope": [
+        "markup.italic"
+      ],
+      "settings": {
+        "foreground": "#d6d6d6",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "scope": [
+        "markup.underline.link",
+        "string.other.link"
+      ],
+      "settings": {
+        "foreground": "#a9c1ff"
+      }
+    },
+    {
+      "scope": [
+        "markup.inserted"
+      ],
+      "settings": {
+        "foreground": "#7fcf9a"
+      }
+    },
+    {
+      "scope": [
+        "markup.deleted",
+        "invalid"
+      ],
+      "settings": {
+        "foreground": "#e88b8b"
+      }
+    }
+  ]
+}

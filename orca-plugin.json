@@ -1,0 +1,39 @@
+{
+  "manifestVersion": 2,
+  "id": "warlock-orca-dark",
+  "name": "Warlock Orca Dark",
+  "version": "1.0.0",
+  "description": "One charcoal surface, one faint hairline, neutral accents, soft-gray type and two-accent code. Matching terminal theme and Instrument Sans UI font.",
+  "engines": {
+    "orca": ">=1.4.253"
+  },
+  "execution": "data",
+  "license": "MIT AND OFL-1.1",
+  "contributes": {
+    "themes": [
+      {
+        "id": "warlock-orca-dark",
+        "title": "Warlock Orca Dark",
+        "path": "themes/dark.json"
+      }
+    ],
+    "terminalThemes": [
+      {
+        "id": "warlock-orca-dark",
+        "title": "Warlock Orca Dark",
+        "path": "terminal/dark.json"
+      }
+    ],
+    "fonts": [
+      {
+        "family": "Instrument Sans",
+        "faces": [
+          {
+            "path": "fonts/instrument-sans.woff2",
+            "weight": "450 700"
+          }
+        ]
+      }
+    ]
+  }
+}
