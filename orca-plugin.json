@@ -2,7 +2,7 @@
   "manifestVersion": 2,
   "id": "warlock-orca-dark",
   "name": "Warlock Orca Dark",
-  "version": "1.0.3",
+  "version": "1.1.0",
   "description": "One charcoal surface, one faint hairline, neutral accents, soft-gray type and two-accent code. Matching terminal theme and Instrument Sans UI font.",
   "engines": {
     "orca": ">=1.4.253"

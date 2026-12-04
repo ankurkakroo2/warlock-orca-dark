@@ -21,6 +21,9 @@ functions and types, mint for strings).
    - **IDE font:** Instrument Sans (it ships inside the theme, so nothing else to install)
    - **Terminal → Dark theme:** Warlock Orca Dark
    - **Terminal → Dark divider color:** `#1e1e1e` (this setting overrides the theme's pane divider)
+   - **Chat UI → Match terminal interface:** on. Orca otherwise lifts the chat 5% lighter than everything else;
+     with this on, the chat uses the theme's terminal colors and matches every other surface. The chat text then
+     uses your terminal font.
 
 Optional: set the terminal **Font family** to Geist Mono.
 
@@ -28,10 +31,9 @@ Optional: set the terminal **Font family** to Geist Mono.
 
 | Role | Color |
 |---|---|
-| Chat, sidebar, right panel, tab bar, status bar, terminal | `#141414` |
-| Full pages (Tasks, Automations, Settings) | `#0a0a0a` (see below) |
+| Every surface: chat, sidebar, right panel, full pages, tab bar, status bar, terminal | `#141414` |
 | Hairlines (status bar, panel edges, dividers, tab separators) | `#191919` |
-| Text: primary / secondary / tertiary | `#d4d4d4` / `#8f8f8f` / `#838383` |
+| Text: primary / secondary / tertiary | `#d4d4d4` / `#8f8f8f` / `#858585` |
 | Selected row / hover in menus | `#212121` / `#262626` |
 | Active tab | `#1c1c1c` fill, `#e4e4e4` text |
 | Primary button | `#d4d4d4` fill, `#141414` text |
@@ -46,9 +48,8 @@ The UI font is Instrument Sans with regular text drawn at weight 450, so it stay
 ## What a theme can't change
 
 Orca draws a few outlines from a fixed share of the text color, which no theme can override: the message box
-edge, the outline on the selected row in pickers, and some sidebar card borders. Orca lifts the chat 5% toward the text color and paints full pages (Tasks, Automations, Settings) on the raw base,
-so the two always differ by about 10 steps. The theme lands the chat exactly on the panel color; full pages sit
-10 steps darker. Making every screen identical needs a one-line change in Orca (let themes set the chat lift).
+edge, the outline on the selected row in pickers, and some sidebar card borders. Without **Match terminal interface**, Orca lifts the chat about 10 steps lighter than every other surface; a theme
+can't remove that lift.
 
 ## Licenses
 
