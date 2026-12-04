@@ -28,9 +28,10 @@ Optional: set the terminal **Font family** to Geist Mono.
 
 | Role | Color |
 |---|---|
-| Every surface: sidebar, chat, panels, tab bar, status bar, terminal | `#141414` |
+| Panels: sidebar, right panel, tab bar, status bar, terminal | `#141414` |
+| Full pages (Tasks, Automations, Settings) / chat | `#0f0f0f` / `#191919` |
 | Hairlines (status bar, panel edges, dividers, tab separators) | `#1a1a1a` |
-| Text: primary / secondary / tertiary | `#d4d4d4` / `#8f8f8f` / `#808080` |
+| Text: primary / secondary / tertiary | `#d4d4d4` / `#8f8f8f` / `#838383` |
 | Selected row / hover in menus | `#212121` / `#262626` |
 | Active tab | `#1c1c1c` fill, `#e4e4e4` text |
 | Primary button | `#d4d4d4` fill, `#141414` text |
@@ -45,8 +46,9 @@ The UI font is Instrument Sans with regular text drawn at weight 450, so it stay
 ## What a theme can't change
 
 Orca draws a few outlines from a fixed share of the text color, which no theme can override: the message box
-edge, the outline on the selected row in pickers, and some sidebar card borders. Full-page views (Tasks,
-Automations, Settings) render one step darker than the chat.
+edge, the outline on the selected row in pickers, and some sidebar card borders. Orca lifts the chat 5% toward the text color and paints full pages (Tasks, Automations, Settings) on the raw base,
+so the two always differ by about 10 steps. The theme splits that evenly: pages sit 5 steps under the panels and
+the chat 5 steps over them.
 
 ## Licenses
 
