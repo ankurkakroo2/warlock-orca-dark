@@ -30,7 +30,7 @@ Optional: set the terminal **Font family** to Geist Mono.
 |---|---|
 | Panels: sidebar, right panel, tab bar, status bar, terminal | `#141414` |
 | Full pages (Tasks, Automations, Settings) / chat | `#0f0f0f` / `#191919` |
-| Hairlines (status bar, panel edges, dividers, tab separators) | `#1a1a1a` |
+| Hairlines (status bar, panel edges, dividers, tab separators) | `#191919` |
 | Text: primary / secondary / tertiary | `#d4d4d4` / `#8f8f8f` / `#838383` |
 | Selected row / hover in menus | `#212121` / `#262626` |
 | Active tab | `#1c1c1c` fill, `#e4e4e4` text |
