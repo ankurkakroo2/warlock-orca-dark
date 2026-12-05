@@ -1,9 +1,9 @@
 {
   "manifestVersion": 2,
   "id": "warlock-orca-dark",
-  "name": "Warlock Orca Dark",
-  "version": "1.1.0",
-  "description": "One charcoal surface, one faint hairline, neutral accents, soft-gray type and two-accent code. Matching terminal theme and Instrument Sans UI font.",
+  "name": "Warlock Orca",
+  "version": "1.2.0",
+  "description": "One-surface themes for Orca, dark and light: one color everywhere, one faint hairline, neutral accents, soft-gray type and two-accent code. Matching terminal themes and Instrument Sans UI font.",
   "engines": {
     "orca": ">=1.4.253"
   },
@@ -15,6 +15,11 @@
         "id": "warlock-orca-dark",
         "title": "Warlock Orca Dark",
         "path": "themes/dark.json"
+      },
+      {
+        "id": "warlock-orca-light",
+        "title": "Warlock Orca Light",
+        "path": "themes/light.json"
       }
     ],
     "terminalThemes": [
@@ -22,6 +27,11 @@
         "id": "warlock-orca-dark",
         "title": "Warlock Orca Dark",
         "path": "terminal/dark.json"
+      },
+      {
+        "id": "warlock-orca-light",
+        "title": "Warlock Orca Light",
+        "path": "terminal/light.json"
       }
     ],
     "fonts": [

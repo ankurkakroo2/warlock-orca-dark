@@ -1,4 +1,8 @@
-# Warlock Orca Dark
+# Warlock Orca
+
+Two themes, **Warlock Orca Dark** and **Warlock Orca Light**, built on the same rules.
+
+## Warlock Orca Dark
 
 A quiet dark theme for [Orca](https://github.com/stablyai/orca). The whole app reads as one surface: one soft
 charcoal, one faint hairline, gray type in three steps, no blue accents. Code uses two accents only (amber for
@@ -50,6 +54,26 @@ The UI font is Instrument Sans with regular text drawn at weight 450, so it stay
 Orca draws a few outlines from a fixed share of the text color, which no theme can override: the message box
 edge, the outline on the selected row in pickers, and some sidebar card borders. Without **Match terminal interface**, Orca lifts the chat about 10 steps lighter than every other surface; a theme
 can't remove that lift.
+
+## Warlock Orca Light
+
+One very light cool gray, `#f6f7f8`, everywhere: chat, panels, full pages, tab bar, status bar and terminal.
+In light mode Orca adds no chat lift, so every screen matches exactly, Settings included.
+
+| Role | Color |
+|---|---|
+| Every surface | `#f6f7f8` |
+| Raised things: message box, your messages, menus, code blocks | `#ffffff` |
+| Selected row / active tab | `#e9eaeb` |
+| Hover | `#eff0f0` |
+| Hairlines | `#e6e6e8` |
+| Text: primary / secondary / tertiary | `#25282c` / `#5f6368` / `#6b6f75` |
+| Primary button | `#25282c` fill, `#f6f7f8` text |
+| Links and accent | `#4a4f56` (underlined in chat) |
+| Code accents | amber `#965a10`, teal `#1c7262` |
+
+In **Settings → Appearance**: Light theme → Warlock Orca Light; Terminal → Light → Warlock Orca Light. Keep
+Theme on **System** to follow macOS between the two.
 
 ## Licenses
 
